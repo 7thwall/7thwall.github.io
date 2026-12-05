@@ -1,0 +1,133 @@
+<!-- test --><!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test Oil Operator: Plant Simulator · Seventh Wall Productions</title>
+<meta name="description" content="Join the closed test of Oil Operator: Plant Simulator on Android. Three steps, free, English and Arabic.">
+<meta name="theme-color" content="#0b171c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'%3E%3Crect width='240' height='240' fill='%230b171c'/%3E%3Cpath fill='none' stroke='%23e6bf83' stroke-width='22' d='M129 170 L170 170 L170 70 L70 70 L70 170 L111 170'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#0b171c;--panel:#10222a;--line:#1f3a44;--stone:#849ba2;--sand:#e6bf83;--ink:#ede7dc;--muted:#9fb0b5}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic","Noto Sans",Tahoma,sans-serif}
+a{color:var(--sand)}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 48px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.studio{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--stone);font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.studio svg{width:34px;height:34px}
+.lang{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer}
+.lang:hover{border-color:var(--stone)}
+header.hero{margin:28px 0 22px}
+.tag{display:inline-block;color:var(--sand);border:1px solid rgba(230,191,131,.4);border-radius:999px;padding:2px 12px;font-size:13px;margin-bottom:12px}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.15;margin:0 0 12px;font-weight:700}
+.lead{color:var(--muted);font-size:17px;margin:0}
+.shot{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);margin:22px 0 30px;aspect-ratio:16/9;background:var(--panel)}
+h2{font-size:20px;margin:0 0 14px}
+ol.steps{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:12px}
+.step{display:grid;grid-template-columns:44px 1fr;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.num{width:44px;height:44px;border-radius:10px;border:2px solid var(--sand);color:var(--sand);display:grid;place-items:center;font-weight:700;font-size:20px}
+.step h3{margin:0 0 4px;font-size:17px}
+.step p{margin:0 0 12px;color:var(--muted);font-size:15px}
+.btn{display:inline-block;background:var(--sand);color:#14120e;text-decoration:none;font-weight:700;border-radius:10px;padding:10px 18px;font-size:15px}
+.btn:hover{filter:brightness(1.07)}
+.btn.off{background:var(--line);color:var(--muted);pointer-events:none}
+.why{border-inline-start:3px solid var(--sand);padding:4px 16px;margin:0 0 30px;color:var(--muted)}
+.why strong{color:var(--ink)}
+details{border-top:1px solid var(--line);padding:12px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600}
+details p{margin:8px 0 0;color:var(--muted)}
+footer{margin-top:36px;color:var(--muted);font-size:13px;display:flex;flex-wrap:wrap;gap:6px 18px}
+footer a{color:var(--muted)}
+.nw{white-space:nowrap}
+[data-l]{display:none}
+html[lang=en] [data-l=en],html[lang=ar] [data-l=ar]{display:revert}
+html[lang=ar] body{font-size:17px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="studio" href="/" aria-label="Seventh Wall Productions">
+      <svg viewBox="0 0 240 240" aria-hidden="true"><g fill="none" stroke-width="9" stroke-linejoin="miter">
+        <path stroke="#849BA2" d="M133 218 L205 218 L205 222 L222 222 L222 205 L218 205 L218 35 L222 35 L222 18 L205 18 L205 22 L35 22 L35 18 L18 18 L18 35 L22 35 L22 205 L18 205 L18 222 L35 222 L35 218 L107 218"/>
+        <path stroke="#849BA2" d="M35 133 L35 205 L205 205 L205 35 L35 35 L35 107"/>
+        <path stroke="#849BA2" d="M192 107 L192 48 L48 48 L48 192 L192 192 L192 133"/>
+        <path stroke="#849BA2" d="M107 61 L61 61 L61 179 L179 179 L179 61 L133 61"/>
+        <path stroke="#849BA2" d="M133 166 L166 166 L166 74 L74 74 L74 166 L107 166"/>
+        <path stroke="#849BA2" d="M87 133 L87 153 L153 153 L153 87 L87 87 L87 107"/>
+        <path stroke="#E6BF83" d="M129 140 L140 140 L140 100 L100 100 L100 140 L111 140"/></g></svg>
+      <span>Seventh Wall<br>Productions</span>
+    </a>
+    <button class="lang" id="lang" type="button">العربية</button>
+  </div>
+
+  <header class="hero">
+    <span class="tag"><span data-l="en">Closed test · Android</span><span data-l="ar">اختبار مغلق · أندرويد</span></span>
+    <h1><bdi dir="ltr">Oil Operator: Plant Simulator</bdi></h1>
+    <p class="lead" data-l="en">Run an oil gathering center from the field to the control room: wells, separators, tanks, pumps and real DCS screens, across 36 missions. Help us test it before launch. It's free, in English and Arabic.</p>
+    <p class="lead" data-l="ar">أدِر مركز تجميع نفط من الميدان إلى غرفة التحكم: آبار وفواصل وخزانات ومضخات وشاشات DCS حقيقية، في 36 مهمة. ساعدنا نجرّبها قبل الإطلاق. مجانية، بالعربي والإنجليزي.</p>
+  </header>
+
+  <img class="shot" width="640" height="360" alt="Aerial view of the oil plant in the game" src="data:image/webp;base64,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">
+
+  <h2><span data-l="en">Join in three steps</span><span data-l="ar">انضم بثلاث خطوات</span></h2>
+  <ol class="steps">
+    <li class="step"><span class="num">1</span><div>
+      <h3><span data-l="en">Join the testers group</span><span data-l="ar">انضم لمجموعة المختبرين</span></h3>
+      <p data-l="en">Use the same Google account that's on your phone's Play Store, then tap “Join group”.</p>
+      <p data-l="ar">استخدم نفس حساب Google اللي على Play Store في جوالك، واضغط «<bdi class="nw" dir="ltr">Join group</bdi>».</p>
+      <a class="btn" href="https://groups.google.com/g/7thwall-testers" target="_blank" rel="noopener"><span data-l="en">Open the group</span><span data-l="ar">افتح المجموعة</span></a>
+    </div></li>
+    <li class="step"><span class="num">2</span><div>
+      <h3><span data-l="en">Become a tester</span><span data-l="ar">صِر مختبِراً</span></h3>
+      <p data-l="en">Open the test page and tap “Become a tester”. If you don't see the button, wait a few minutes after joining and make sure you're on the same account.</p>
+      <p data-l="ar">افتح صفحة الاختبار واضغط «<bdi class="nw" dir="ltr">Become a tester</bdi>». إذا ما ظهر لك الزر، انتظر كم دقيقة بعد الانضمام وتأكد إنك على نفس الحساب.</p>
+      <a class="btn" href="https://play.google.com/apps/testing/com.seventhwall.oiloperator" target="_blank" rel="noopener"><span data-l="en">Open the test page</span><span data-l="ar">افتح صفحة الاختبار</span></a>
+    </div></li>
+    <li class="step"><span class="num">3</span><div>
+      <h3><span data-l="en">Install and keep it for 14 days</span><span data-l="ar">ثبّتها وخلّها 14 يوماً</span></h3>
+      <p data-l="en">Download it from Google Play and keep it installed for 14 days. Play when you like and tell us what you think.</p>
+      <p data-l="ar">حمّلها من Google Play وخلّها مثبّتة 14 يوماً. العب متى ما حبيت وقول لنا رأيك.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.seventhwall.oiloperator" target="_blank" rel="noopener"><span data-l="en">Open on Google Play</span><span data-l="ar">حمّلها من Google Play</span></a>
+    </div></li>
+  </ol>
+
+  <p class="why" data-l="en"><strong>Why 14 days?</strong> Google asks new games to run a closed test with at least 12 testers for 14 days in a row before they can launch publicly. Every tester who stays counts.</p>
+  <p class="why" data-l="ar"><strong>ليش 14 يوماً؟</strong> Google تطلب من الألعاب الجديدة اختباراً مغلقاً فيه 12 مختبِراً على الأقل لمدة 14 يوماً متواصلة قبل الإطلاق للعامة. كل مختبِر يبقى معنا يفرق.</p>
+
+  <h2><span data-l="en">Questions</span><span data-l="ar">أسئلة</span></h2>
+  <details><summary><span data-l="en">Is there an iPhone version?</span><span data-l="ar">فيه نسخة آيفون؟</span></summary>
+    <p data-l="en">Android only for now.</p><p data-l="ar">حالياً أندرويد فقط.</p></details>
+  <details><summary><span data-l="en">Is it free? Do I need an account?</span><span data-l="ar">مجانية؟ أحتاج حساب؟</span></summary>
+    <p data-l="en">It's free and needs no account. The test version only shows test ads.</p><p data-l="ar">مجانية وما تحتاج حساب. ونسخة الاختبار فيها إعلانات تجريبية بس.</p></details>
+  <details><summary><span data-l="en">Do I have to play every day?</span><span data-l="ar">لازم ألعب كل يوم؟</span></summary>
+    <p data-l="en">No. Just keep it installed for 14 days and open it now and then.</p><p data-l="ar">لا، بس خلّها مثبّتة 14 يوماً وافتحها بين فترة وفترة.</p></details>
+  <details><summary><span data-l="en">Where do I send feedback?</span><span data-l="ar">وين أرسل ملاحظاتي؟</span></summary>
+    <p data-l="en">Email <a href="mailto:7thwallprod@gmail.com">7thwallprod@gmail.com</a>, or use “Send private feedback” on the game's Play Store page.</p><p data-l="ar">على <a href="mailto:7thwallprod@gmail.com">7thwallprod@gmail.com</a>، أو من «إرسال ملاحظات خاصة» في صفحة اللعبة على Play Store.</p></details>
+
+  <footer>
+    <bdi dir="ltr">© 2026 Seventh Wall Productions</bdi>
+    <a href="/oil-operator/"><span data-l="en">About the game</span><span data-l="ar">عن اللعبة</span></a>
+    <a href="/oil-operator/privacy/"><span data-l="en">Privacy policy</span><span data-l="ar">سياسة الخصوصية</span></a>
+  </footer>
+</div>
+<script>
+(function(){
+  var html=document.documentElement, btn=document.getElementById('lang');
+  function set(l){
+    html.lang=l; html.dir=l==='ar'?'rtl':'ltr';
+    btn.textContent=l==='ar'?'English':'العربية';
+    document.title=l==='ar'?'جرّب Oil Operator: Plant Simulator · السور السابع':'Test Oil Operator: Plant Simulator · Seventh Wall Productions';
+  }
+  var q=location.search+location.hash, l;
+  if(/\bar\b|lang=ar/.test(q)) l='ar'; else if(/\ben\b|lang=en/.test(q)) l='en';
+  else l=((navigator.language||'en').toLowerCase().indexOf('ar')===0)?'ar':'en';
+  set(l);
+  btn.addEventListener('click',function(){set(html.lang==='ar'?'en':'ar')});
+})();
+</script>
+</body>
+</html>
